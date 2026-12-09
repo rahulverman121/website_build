@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="60" height="60" viewBox="0 0 60 60">
+    <g fill="none" fill-rule="evenodd">
+        <g>
+            <g>
+                <g fill="#505050" fill-opacity=".5" stroke="#35FFA7" stroke-width="2" transform="translate(-1590 -738) translate(1590 738)">
+                    <circle cx="30" cy="30" r="29"/>
+                </g>
+                <text fill="#FFF" font-family="NunitoSans-Bold, Nunito Sans" font-size="24" font-weight="bold" letter-spacing="1" transform="translate(-1590 -738) translate(1590 738)">
+                    <tspan x="12.172" y="38">CH</tspan>
+                </text>
+            </g>
+        </g>
+    </g>
+</svg>

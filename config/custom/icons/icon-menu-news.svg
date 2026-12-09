@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="20" height="18" viewBox="0 0 20 18">
+    <g fill="none" fill-rule="evenodd" transform="translate(1 1)">
+        <path fill="#202020" stroke="#35FFA7" d="M18.5 2.5V15c0 .414-.168.79-.44 1.06-.27.272-.646.44-1.06.44h0-2c-.414 0-.79-.168-1.06-.44-.272-.27-.44-.646-.44-1.06h0V2.5h5z"/>
+        <rect width="17" height="17" x="-.5" y="-.5" fill="#202020" stroke="#35FFA7" rx="1"/>
+        <path fill="#35FFA7" d="M2 2H7V7H2zM9 3H14V4H9zM9 5H14V6H9zM2 10H14V11H2zM2 12H14V13H2z"/>
+    </g>
+</svg>

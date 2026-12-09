@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="21" height="24" viewBox="0 0 21 24">
+    <g fill="#FFF" fill-rule="evenodd">
+        <path d="M8.889 3.34V0l4.444 4.454L8.89 8.908v-3.34c-3.667 0-6.667 3.006-6.667 6.68 0 1.114.334 2.228.778 3.119l-1.667 1.67C.556 15.589 0 14.031 0 12.249c0-4.9 4-8.908 8.889-8.908z" transform="translate(.2 .8)"/>
+        <text font-family="NunitoSans-ExtraBold, Nunito Sans" font-size="11.2" font-weight="600" transform="translate(.2 .8)">
+            <tspan x="6.197" y="19.153">10</tspan>
+        </text>
+    </g>
+</svg>

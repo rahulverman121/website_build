@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="38" height="30" viewBox="0 0 38 30">
+    <defs>
+        <linearGradient id="prefix__b" x1="50%" x2="50%" y1="0%" y2="57.713%">
+            <stop offset="0%" stop-color="#FFFFFF" stop-opacity=".5"/>
+            <stop offset="100%" stop-opacity=".5"/>
+        </linearGradient>
+        <linearGradient id="prefix__d" x1="50%" x2="50%" y1="0%" y2="100%">
+            <stop offset="0%" stop-color="#FFFFFF" stop-opacity=".5"/>
+            <stop offset="100%" stop-opacity=".5"/>
+        </linearGradient>
+        <path id="prefix__a" d="M34.23 2.442c1.541 0 2.701 1.245 2.587 2.781l-1.63 21.996C35.072 28.753 33.731 30 32.192 30H5.402c-1.539 0-2.876-1.245-2.986-2.781L.851 5.223c-.093-1.308.737-2.407 1.94-2.703V1.394C2.79.627 3.416 0 4.188 0h8.02c.769 0 1.397.624 1.397 1.394v1.048H34.23z"/>
+        <path id="prefix__c" d="M2.975 4.186c-1.653 0-2.951 1.352-2.9 3L.704 27C.756 28.657 2.133 30 3.8 30h29.728c1.657 0 3.043-1.352 3.095-2.999l.628-19.816c.052-1.656-1.257-2.999-2.9-2.999H2.975z"/>
+    </defs>
+    <g fill-rule="evenodd">
+        <use xlink:href="#prefix__a"/>
+        <use fill="url(#prefix__b)" xlink:href="#prefix__a"/>
+        <g>
+            <use xlink:href="#prefix__c"/>
+            <use fill="url(#prefix__d)" xlink:href="#prefix__c"/>
+        </g>
+    </g>
+</svg>
