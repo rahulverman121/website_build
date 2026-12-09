@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="60" height="60" viewBox="0 0 60 60">
+    <g fill-rule="evenodd">
+        <g>
+            <g>
+                <g fill="#505050" fill-opacity=".5" stroke="currentColor" stroke-width="2" transform="translate(-1790 -526) translate(1790 526)">
+                    <circle cx="30" cy="30" r="29"/>
+                </g>
+                <g transform="translate(-1790 -526) translate(1790 526) translate(11.962 14)">
+                    <path fill="#FFF" d="M26.305 7.012V7c0 1.093.267 2.118.733 3h-7c-.553 0-1-.448-1-1v-.988c0-.552.447-1 1-1h6.267z"/>
+                    <rect width="13" height="3" x="19.038" y="14.041" fill="#FFF" rx="1"/>
+                    <rect width="9" height="3" x="19.038" y="21.07" fill="#FFF" rx="1"/>
+                    <rect width="2.454" height="23.35" x="6.286" y="4" fill="#FFF" rx="1"/>
+                    <path fill="#FFF" d="M14.29 18.998l.04.04.359.379c.365.386.365.989 0 1.374l-6.432 6.8c-.208.221-.493.326-.774.312-.251.005-.504-.086-.701-.272l-.04-.04-6.43-6.8c-.366-.385-.366-.988 0-1.374l.358-.38c.38-.4 1.012-.418 1.413-.039l.04.04 5.376 5.685 5.378-5.685c.38-.401 1.013-.42 1.414-.04z" transform="matrix(-1 0 0 1 15 0)"/>
+                    <circle cx="34.038" cy="5" r="5"/>
+                </g>
+            </g>
+        </g>
+    </g>
+</svg>
