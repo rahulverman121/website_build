@@ -1,0 +1,34 @@
+@charset "UTF-8";
+/* CSS Document */
+
+@font-face {
+	font-family: _elight;
+	src: url(../config/custom/fonts/NunitoSans-ExtraLight.ttf);
+}
+@font-face {
+	font-family: _light;
+	src: url(../config/custom/fonts/NunitoSans-Light.ttf);
+}
+@font-face {
+	font-family: _bold;
+	src: url(../config/custom/fonts/NunitoSans-SemiBold.ttf);
+}
+@font-face {
+	font-family: _medium;
+	src: url(../config/custom/fonts/NunitoSans-Regular.ttf);
+}
+
+
+._elight{
+	font-family: _elight;
+}
+._light{
+	font-family: _light;
+}
+
+._bold{
+	font-family: _bold;
+}
+._medium{
+	font-family: _medium;
+}
