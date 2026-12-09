@@ -1,0 +1,1255 @@
+:root {
+	--theme: "dark";
+	--primaryHighlightColor: "#35FFA7";
+	--primaryBaseColor: "#000000";
+	--secondaryColor: "#FFFFFF";
+	--silverColor: "#c0c0c0";
+	--graphiteBlack: "#252929";
+	--mediumGrey: "#505050";
+	--lightGrey: "#808080";
+	--darkGrey: "#202020";
+	--spaceGrey: "#2a3139";
+	--redColor: "#FF2B2B";
+	--epgFocusBgColor: "#404040";
+	--epgFocusTextColor: "#FFFFFF";
+	--primaryFocusBgColor: "#404040";
+	--focusBgColor: rgba(255, 255, 255, 0.1);
+	--focusFilterBgColor: rgba(128, 128, 128, 0.2);
+}
+
+#webion {
+	height: 100%;
+	flex: 1;
+	position: fixed;
+	top: 0px;
+	width: 100%;
+}
+
+body {
+	background: #000;
+	/* overflow: hidden; */
+	height: 100vh;
+	width: 100%;
+	margin: 0;
+}
+
+.hList {
+	overflow: visible;
+}
+
+/* .css-text-901oao {
+	-webkit-line-clamp: 1;
+    -webkit-box-orient: vertical;
+    display: -webkit-inline-box;
+	white-space: pre-wrap;
+} */
+
+div[data-testid~="exitApp-popup-yes"],
+div[data-testid~="exitApp-popup-no"],
+div[data-testid="signon-screen-container"] div:focus {
+	transform: none !important;
+}
+
+div[data-testid="add-device-continue-button"] {
+	transform: none !important;
+}
+
+div[data-focusable="false"]:focus {
+	transform: none;
+}
+
+div[data-testid="#tid_settings_menuList_items_container"] div[data-focusable]:focus {
+	transform: perspective(650px) translate3d(0, 1px, 118px);
+}
+
+div[data-testid="blazing_scroller_live_items"] div[data-focusable]:focus {
+	transform: perspective(650px) translate3d(0.5px, 5px, 60.5px);
+}
+
+body.no-anim div[data-testid="discover-screen"] div[data-focusable]:focus {
+	transform: unset;
+}
+
+body.no-anim div[data-testid="discover-screen"] div[data-focusable] {
+	transition: unset;
+}
+
+div[data-testid="discover-screen"] div[data-focusable] {
+	transition-delay: 0ms !important;
+	transition-property: transform;
+	transition-duration: 0ms !important;
+	transition-timing-function: cubic-bezier(0.19, 1, 0.22, 1);
+}
+
+div[data-testid="animated_mediacard_view"] div[data-testid="media_card_tabs"] div[data-focusable]:focus,
+div[data-testid="animated_mediacard_view"] div[data-testid="media_card_tabs"] div[data-focusable]:hover {
+	transform: perspective(650px) translate3d(1px, 0, 60px);
+}
+
+div[data-testid*="ondemand_strip_latest_item_"] div[data-testid="content-strip-item"]:hover {
+	display: flex !important;
+	border: 2px solid var(--primaryHighlightColor) !important;
+}
+
+div[data-testid*="explore_genre_item_"] div[data-testid*="explore_genre_strip_"]:hover {
+	display: flex !important;
+	border: 2px solid var(--primaryHighlightColor) !important;
+}
+
+div[data-testid*="explore_browse_by_item_"] div[data-testid*="explore_browse_strip_"]:hover {
+	display: flex !important;
+	border: 2px solid var(--primaryHighlightColor) !important;
+}
+
+div[data-testid="replay_channel_logo_container"]:hover {
+	display: flex !important;
+	border: 2px solid var(--primaryHighlightColor) !important;
+	background-color: var(--primaryFocusBgColor);
+}
+
+div[data-testid*="replay_event_latest_"]:hover {
+	display: flex !important;
+	border: 2px solid var(--primaryHighlightColor) !important;
+	background-color: var(--primaryFocusBgColor);
+}
+
+div[data-testid*="replayChannelEvent_strip_"] div[data-testid="content-strip-item"]:hover {
+	display: flex !important;
+	border: 2px solid var(--primaryHighlightColor) !important;
+}
+
+div[data-testid="testid_media_card_repeat"] div[data-testid^="content_strip_poster_container"]:hover {
+	border: 2px solid var(--primaryHighlightColor) !important;
+	overflow: hidden;
+}
+
+div[data-testid="testid_media_card_repeat"]:hover div[data-testid^="content_strip_poster_container"] {
+	border: 2px solid var(--primaryHighlightColor) !important;
+	overflow: hidden;
+}
+
+div[data-testid="testid_media_card_repeat"]:hover span,
+div[data-testid="testid_media_card_repeat"]:hover div {
+	opacity: 1 !important;
+	color: var(--secondaryColor) !important;
+}
+
+div[data-testid="testid_media_card_repeat"]:hover img {
+	opacity: 1 !important;
+	filter: brightness(1.3);
+	object-fit: contain !important;
+}
+
+div[data-testid="profile-letter-container"]:hover,
+div[data-testid="add-accountcontainer"]:hover,
+div[data-testid*="profile_avatar_container_"]:hover,
+div[data-testid="choose-profile-avatar"]:hover,
+div[data-testid="choose-avatar-button"]:hover {
+    border: 2px solid var(--primaryHighlightColor) !important;
+    background-color: var(--primaryFocusBgColor);
+}
+
+div[data-testid="profile-box-container"]:hover div[data-testid="profile-name"] {
+	opacity: 1 !important;
+}
+
+div[data-testid="choose-avatar-button"]:hover div[data-testid="profile-button-text"],
+div[data-testid="done-button"]:hover div[data-testid="profile-button-text"],
+div[data-testid="delete-button"]:hover div[data-testid="profile-button-text"] {
+	opacity: 1 !important;
+}
+
+div[data-testid="done-button"]:hover,
+div[data-testid="delete-button"]:hover,
+div[data-testid="edit-profile-button"]:hover {
+	border-color: var(--primaryHighlightColor) !important;
+}
+
+div[data-testid="inner_list_item"] div[data-testid="listItemTileOptionDescripton"]:hover {
+	color: white;
+}
+
+div[data-testid="animated_mediacard_view"] div[data-testid="media_card_tabs"] div[data-testid="tab_view_item"]:focus,
+div[data-testid="animated_mediacard_view"] div[data-testid="media_card_tabs"] div[data-testid="tab_view_item"]:hover {
+	transform: unset;
+}
+
+div[data-testid="animated_mediacard_view"] div[data-testid="media_card_menu_horizontal_media_card_tabView"] div[data-focusable]:focus,
+div[data-testid="animated_mediacard_view"] div[data-testid="media_card_menu_horizontal_media_card_tabView"] div[data-focusable]:hover {
+	transform: unset;
+}
+
+div[data-testid="animated_mediacard_view"] div[data-testid="secondary_media_card_menu_horizontal_media_card_tabView"] div[data-focusable]:focus,
+div[data-testid="animated_mediacard_view"] div[data-testid="secondary_media_card_menu_horizontal_media_card_tabView"] div[data-focusable]:hover {
+	transform: unset;
+}
+
+div[data-testid="animated_mediacard_view"] div[data-testid="media_card_tabs"] div[data-testid="episodesTab"] div[data-focusable]:focus,
+div[data-testid="animated_mediacard_view"] div[data-testid="media_card_tabs"] div[data-testid="episodesTab"] div[data-focusable]:hover {
+	transform: perspective(650px) translate3d(0, 0, 36px);
+}
+
+div[data-testid="episode-main-container"]:hover div[data-testid="mediacard-episode-title"]{
+	border-bottom:  2px solid var(--primaryHighlightColor);
+}
+
+div[data-testid="message-popup-main-view"] div[data-testid="message-popup-tv"]:focus {
+	transform: unset;
+}
+
+body.no-anim div[data-testid="media_card_strips_test_id"] div[data-focusable]:focus {
+	transform: unset;
+}
+
+body.no-anim div[data-testid="media_card_strips_test_id"] div[data-focusable] {
+	transition: unset;
+}
+
+div[data-testid="media_card_strips_test_id"] div[data-focusable] {
+	transition-delay: 0ms !important;
+	transition-property: transform;
+	transition-duration: 0ms !important;
+	transition-timing-function: cubic-bezier(0.19, 1, 0.22, 1);
+}
+
+div[data-testid="media_card_strips_test_id"] div[data-focusable]:focus {
+	transform: perspective(650px) translate3d(1px, 0, 72px);
+}
+
+div[data-testid="RecyclerListView"] > div > div > div > div > div {
+	overflow: visible !important;
+}
+
+div[data-testid="discover-screen"] div[data-focusable]:focus {
+	transform: perspective(900px) translate3d(0px, 2px, 50px);
+}
+
+div[data-testid*="umbrella_operator_"]:hover {
+	transform: perspective(900px) translate3d(0px, 2px, 56px);
+}
+
+div[data-testid="umbrella-go-back-signon-screen"]:hover {
+	opacity: 1;
+}
+
+div[data-testid="umbrella-go-back-button-for-TV-text"]:hover {
+	opacity: 1;
+}
+
+div[data-testid="time_line_focus_container"]:focus {
+	transform: unset;
+}
+
+.noAnim {
+	transition: all 1ms linear !important;
+}
+
+div[data-testid="menu-root-container"] div[data-focusable] {
+	transition: none !important;
+	transform: none !important;
+	margin-top: 0;
+}
+
+div[data-testid="popup"] {
+	top: 50%;
+	left: 50%;
+	transform: translate(-50%, -50%);
+}
+
+div[data-testid="DotsContainer"] > div:first-child {
+	opacity: 0.5;
+}
+
+div[data-testid="DotsContainer"] > div:last-child {
+	opacity: 0.5;
+}
+
+div[data-testid="DotsContainer"] > div:nth-child(2) {
+	opacity: 0.7;
+}
+
+div[data-testid="DotsContainer"] > div:nth-last-child(2) {
+	opacity: 0.7;
+}
+
+div[data-testid="pinsDots"] {
+	width: auto;
+}
+
+div[data-testid="popup"] > div:first-child {
+	width: 100%;
+	height: 100%;
+}
+
+div[data-testid="auto-sign-in-container"],
+div[data-testid="auto-sign-in-container-error"] {
+	position: fixed;
+}
+
+div[data-testid="HBBTVContainer"] {
+	position: fixed;
+	transition: 1s;
+}
+
+div[data-testid="menu-root-container"] div[data-focusable]:focus {
+	transition: none !important;
+	transform: none !important;
+	margin-top: 0;
+}
+
+.noScroll {
+	overflow: hidden;
+}
+
+div[data-testid="auto-sign-in-error-menu"] > div:nth-child(2) > div {
+	overflow-x: hidden;
+}
+
+/* .itemAnim500Transform.scrollAminLongPress div[data-focusable] {
+		transition: transform 200ms linear;
+	} */
+
+.itemAnim500Transform {
+	transition: transform 600ms cubic-bezier(0.19, 1, 0.22, 1);
+	position: relative;
+}
+
+.itemAnim500Transform.scrollAminLongPress {
+	transition: transform 200ms linear;
+}
+
+input,
+* {
+	outline: none;
+}
+
+::-webkit-scrollbar {
+	width: 0px;
+	overflow-y: hidden;
+	display: none;
+}
+
+#webion > div,
+#webion > div > div,
+#webion > div > div > div {
+	height: inherit;
+}
+
+.vjs-tech.vjs-shaka {
+	width: 100%;
+	height: 100vh;
+}
+
+/* EXPLORE */
+
+body.no-anim div[data-testid="explore-container"] div[data-focusable]:focus {
+	transform: unset;
+}
+
+div[data-focusable]:hover div[data-testid="live_strip_eventTitle"] div[data-testid="live_strip_eventTitle_parentalLock"] svg,
+div[data-focusable]:hover div[data-testid="explore-mosaic-titleTxt-el"] div[data-testid="explore-mosaic-titleTxt-parental-lock"] svg,
+div[data-focusable]:hover div[data-testid="content-strip-item-meta-data-parental-lock"] svg,
+div[data-focusable]:hover div[data-testid="mediacard-episode-title-parental-lock"] svg,
+div[data-focusable]:hover div[data-testid^="discover_rail_item_strip_"] div[data-testid="discover-rail-item-strip-parental-lock"] svg{
+    fill: var(--secondaryColor);
+}
+
+body.no-anim div[data-testid="explore-container"] div[data-focusable] {
+	transform: unset;
+}
+
+/* LIVE */
+
+div[data-testid="hero_strip_0"] {
+	margin-top: 0;
+}
+
+body.no-anim div[data-testid="blazzer_id_container"] div[data-focusable]:focus {
+	transform: unset;
+}
+
+body.no-anim div[data-testid="blazzer_id_container"] div[data-focusable] {
+	transform: unset;
+}
+
+body.no-anim div[data-testid="blazing_scroller_live_items"] div[data-focusable]:focus {
+	transform: unset;
+}
+
+body.no-anim div[data-testid="blazing_scroller_live_items"] div[data-focusable] {
+	transform: unset;
+}
+div[data-testid^="live_row_rendering_"] > div > div > div > div {
+	overflow: visible !important;
+}
+
+div[data-testid="fav-manage-popup"] div[data-focusable]:focus {
+	transform: unset;
+}
+
+svg[testid="svg"] g,
+svg[testid="svg"] path,
+svg[testid="svg"] rect {
+	fill: inherit;
+	opacity: inherit;
+	stroke: inherit;
+}
+
+div[data-testid="header-secondary-buttons"] div[data-focusable]:focus {
+	transform: unset;
+}
+
+div[data-testid="render-player-overlay"] div[data-focusable]:focus {
+	transform: unset;
+}
+
+div[data-testid="contetn-strip-view"] div[data-focusable]:focus {
+	transform: unset;
+}
+
+div[data-testid="magazine-item-rail-view"] div[data-focusable]:focus {
+	transform: unset;
+}
+
+div[data-testid="settingsParentalSliderContainer_unset"] div[data-focusable]:focus {
+	transform: unset;
+}
+
+div[data-testid="DisableTextHighlighting_SettingsMenu"] div[data-focusable]:focus {
+	transform: unset;
+}
+
+div[data-testid="user-account-management_list"] div[data-focusable]:focus {
+	transform: unset;
+}
+
+div[data-testid="toast-message-main"] div[data-focusable]:focus {
+	transform: unset;
+}
+
+/* Hover effect */
+
+div[data-testid="customizeContainer"]:hover div:only-child {
+	color: var(--darkGrey);
+}
+
+div[data-testid="magazine-item-rail-view"]:hover {
+	z-index: 2;
+}
+
+div[data-testid="toast-close-icon"]:hover svg[testid="svg"] g {
+	fill: var(--secondaryColor);
+}
+
+div[data-testid*="live_strip_"]:hover div[data-testid="title-container"] {
+	display: flex !important;
+}
+
+div[data-testid*="live_strip_"]:hover div[data-testid="content-strip-focusbar"] {
+	background-color: var(--primaryHighlightColor);
+}
+
+div[data-testid*="live_strip_"]:hover div[data-testid*="discover_rail_item_strip_"] {
+	color: var(--secondaryColor);
+}
+
+div[data-testid*="umbrella_operator_"]:hover div[data-testid="Operator-Container"] {
+	display: flex !important;
+	filter: drop-shadow(0px 0px 20px rgba(0, 0, 0, 0.5));
+}
+
+div[data-testid*="umbrella_operator_"]:hover div[data-testid="Focus-Bar"] {
+	background-color: var(--primaryHighlightColor);
+}
+
+div[data-testid*="umbrella_operator_"]:hover div[data-testid*="UniqueAccount-text"] {
+	color: var(--secondaryColor);
+}
+
+div[data-testid="userAccountDropdown"]:hover div[data-testid="username-text"] {
+	color: var(--secondaryColor);
+}
+
+div[data-testid="userAccountDropdown"]:hover svg {
+	fill: var(--secondaryColor);
+}
+
+svg[testid="settings-icon"] path {
+	fill: inherit;
+}
+
+svg[testid="search-icon"] path {
+	fill: inherit;
+}
+
+div[data-testid="tab_view_item"]:hover div[data-testid="tabViewItem"] {
+	color: var(--secondaryColor);
+}
+
+div[data-testid*="actionbar_item_"]:hover svg[testid="svg"] {
+	opacity: 1;
+}
+
+div[data-testid="hoverButton"]:hover {
+	background-color: var(--darkGrey);
+}
+
+div[data-testid="hoverButton"]:hover svg {
+	fill: var(--secondaryColor);
+}
+
+div[data-testid="hoverButtonWithoutBg"]:hover svg {
+	fill: var(--secondaryColor);
+}
+
+div[data-testid="PlayerControlButtons"]:hover {
+	opacity: 1 !important;
+}
+
+div[data-testid="PlayerControlButtons"]:hover svg[testid="svg"] {
+	opacity: 1 !important;
+}
+
+div[data-testid="PlayerControlButtons-disabled"] {
+	opacity: 0.4;
+}
+
+div[data-testid*="actionbar_item_"]:hover div[data-testid*="actionbar-item-text"] {
+	opacity: 1 !important;
+}
+
+div[data-testid*="actionbar_item_"]:hover div[data-testid*="actionbar-item-icon"] {
+	border: 1.5px solid var(--primaryHighlightColor);
+}
+
+div[data-testid*="hero-info-card"] div[data-testid*="actionbar-item-icon"]:hover {
+	border: 1.5px solid var(--primaryHighlightColor);
+}
+
+div[data-testid="hero-info-back-icon"]:hover {
+	background-color: rgba(32, 32, 32, 1);
+}
+
+div[data-testid*="BINGE_WATCHING_SUGGESTION"] div[data-testid="bingeWatching-cancel-button"]:hover > div > div {
+	border: 1.5px solid var(--primaryHighlightColor);
+}
+
+div[data-testid*="BINGE_WATCHING_SUGGESTION"] div[data-testid="bingeWatching-cancel-button"]:hover div {
+	color: var(--secondaryColor);
+}
+
+div[data-testid="button-signon-focus-box"] {
+	width: auto !important;
+	min-width: 200px;
+	padding-left: 30px;
+	padding-right: 30px;
+}
+
+div[data-testid="button-signon-focus-box"] div[data-testid="button-signon-text"] {
+	position: relative !important;
+	white-space: nowrap;
+}
+
+div[data-testid="button-signon-focus-box"]:hover {
+	border-color: var(--secondaryColor) !important;
+}
+
+div[data-testid="button-signon-focus-box"]:hover div[data-testid="button-signon-text"] {
+	opacity: 1;
+}
+
+
+div[data-testid="button-start-exploring-focus-box"] {
+	width: auto !important;
+	min-width: 200px;
+	padding-left: 30px;
+	padding-right: 30px;
+}
+
+div[data-testid="button-start-exploring-focus-box"] div[data-testid="button-start-exploring-text"] {
+	position: relative !important;
+	white-space: nowrap;
+}
+
+div[data-testid="button-start-exploring-focus-box"]:hover {
+	border-color: var(--secondaryColor) !important;
+}
+
+div[data-testid="button-start-exploring-focus-box"]:hover div[data-testid="button-start-exploring-text"] {
+	opacity: 1;
+}
+
+div[data-testid="sign-in-button"]:hover,
+div[data-testid="start-exploring-button"]:hover {
+	border-color: var(--secondaryColor) !important;
+}
+
+div[data-testid="recover-password-text"]:hover {
+	opacity: 1;
+}
+
+div[data-testid="terms-condition-text"]:hover {
+	opacity: 1;
+}
+
+div[data-testid="settings_option"]:hover div {
+	opacity: 1 !important;
+}
+
+div[data-testid="progress-bar"]:hover div[data-testid="progress_bar_buffer"] {
+	background-color: var(--primaryHighlightColor);
+}
+
+div[data-testid*="record_popup_item_"]:hover {
+	outline: 2px solid var(--primaryHighlightColor);
+	background-color: rgba(255, 255, 255, 0.06);
+}
+
+div[data-testid*="record_popup_item_"]:hover div[data-testid="item_title"] {
+	color: var(--secondaryColor);
+}
+
+div[data-testid*="record_popup_item_"]:hover svg path {
+	fill: var(--secondaryColor);
+	opacity: 1;
+}
+
+div[data-testid="advanced-view"]:hover div[data-testid="advanced-title"] {
+	color: var(--secondaryColor);
+}
+
+div[data-testid="advanced-view"]:hover svg {
+	fill: var(--secondaryColor);
+}
+
+div[data-testid="multitab_disabled"]:hover div[data-testid*="multi_select_tab_"] {
+	cursor: default;
+}
+
+div[data-testid*="multi_select_tab_"]:hover {
+	cursor: pointer;
+}
+
+div[data-testid="no_content_container"] {
+	z-index: -1;
+}
+
+div[data-testid="saved_content_strip_scrollViewer"] div[data-testid="no_content_container"] {
+	z-index: unset;
+}
+
+div[data-testid="scheduled_recording_view"] div[data-testid="no_content_container"] {
+	z-index: unset;
+}
+
+div[data-testid="scheduled_recording_view"] div[data-testid="#tid_header_container"] {
+	z-index: unset !important;
+}
+
+div[data-testid="scheduled_recording_view"] div[data-testid="containerChild"] {
+	z-index: unset;
+}
+
+@media (max-width: 1024px) {
+	div[data-testid="second-level-screen"] {
+		align-items: center;
+	}
+}
+
+@media (min-width: 1025px) {
+	svg[testid="settings-icon-focused"] path {
+		fill: var(--primaryHighlightColor);
+	}
+
+	svg[testid*="search-icon-focused"] path {
+		fill: var(--primaryHighlightColor);
+	}
+
+	div[data-testid="header-secondary-buttons"]:hover div[data-testid="sort-title-text"] {
+		display: flex;
+	}
+
+	div[data-testid="testid_media_card_discover"]:hover div[data-testid="content-strip-item-meta-data"] {
+		display: flex;
+	}
+
+	div[data-testid="onDemand-Main-List"] div[data-testid*="content-strip-item"]:hover div[data-testid="content-strip-item-meta-data"] {
+		display: flex;
+	}
+
+	div[data-testid="replay-channel-event-main-list"] div[data-testid*="content-strip-item"]:hover div[data-testid="content-strip-item-meta-data"] {
+		display: flex;
+	}
+
+	div[data-testid="header-secondary-buttons"]:hover div[data-testid="sort-icon"] svg circle {
+		stroke: var(--primaryHighlightColor);
+	}
+
+	div[data-testid="header-secondary-buttons"]:hover div[data-testid="sort-icon"] svg path:not(:nth-of-type(3)) {
+		fill: var(--secondaryColor);
+	}
+
+	div[data-testid="tab_view_item"] svg[testID*="search-icon"] {
+		margin-left: 20px;
+		margin-right: 20px;
+	}
+
+	div[data-testid="tab_view_item"]:hover svg[testID*="search-icon"] {
+		fill: var(--secondaryColor);
+		opacity: 1;
+	}
+
+	div[data-testid="flexContainerSearchResult"] div[data-focusable]:hover {
+		transform: perspective(650px) translate3d(0, 0, 50px);
+	}
+
+	div[data-testid*="explore_result_strip_tile_"]:hover div[data-testid="content-strip-focusbar"] {
+		background-color: var(--primaryHighlightColor);
+	}
+
+	div[data-testid="explore-search-bar-main"]:hover input:not(:focus) {
+		border-color: var(--secondaryColor);
+	}
+
+	div[data-testid="header-secondary-buttons"]:hover svg[testid="svg"] {
+		fill: var(--primaryHighlightColor);
+	}
+
+	div[data-testid="header-secondary-buttons"]:hover svg[testid="svg"] circle {
+		stroke: var(--primaryHighlightColor);
+	}
+
+	div[data-testid="reminder-manage-popup-list"] div[data-focusable]:focus {
+		transform: unset;
+	}
+
+	div[data-focusable] {
+		transition: transform 250ms cubic-bezier(0.19, 1, 0.22, 1);
+	}
+
+	div[data-testid*="item_input_"],
+	div[data-testid="edit-profile-button"],
+	div[data-testid="done-button"],
+	div[data-testid="delete-button"] 
+	div[data-testid="manage-button-desktop"] {
+		transform: none !important;
+	}
+	
+	div[data-focusable] * {
+		transition: none !important;
+	}
+
+	div[data-focusable]:focus {
+		transform: perspective(650px) translate3d(0, 0, 50px);
+		/* transform: scale(1.075); */
+	}
+
+	div[data-testid*="resolution_settings_list"] div[data-focusable]:focus {
+		transform: none !important;
+	}
+
+	div[data-testid="search_result_mosaic_list"] div[data-testid*="sec_list_row_"] div[data-focusable]:hover {
+		transform: perspective(650px) translate3d(0, 0, 50px);
+	}
+
+	div[data-testid*="search_result_mosaic_list"] div[data-testid*="sec_list_row_"]:hover div[data-testid="content-strip-focusbar"] {
+		background-color: var(--primaryHighlightColor);
+	}
+
+	div[data-testid="explore_recent_strip"] div[data-testid*="content-strip-item"]:hover {
+		transform: perspective(650px) translate3d(0, 0, 50px);
+	}
+
+	div[data-testid="explore_recent_strip"] div[data-testid*="content-strip-item"]:hover div[data-testid="content-strip-item-meta-data"] {
+		display: flex;
+	}
+
+	div[data-testid*="content-strip-item"]:hover div[data-testid="trailer-strip-item-duration"] {
+		display: none;
+	}
+
+	div[data-testid="explore_recent_strip"] div[data-focusable]:focus {
+		transform: unset;
+	}
+
+	div[data-testid*="filter_item_"]:hover {
+		background-color: var(--focusFilterBgColor);
+	}
+
+	div[data-testid*="filter_item_"]:hover div[data-testid="filter-focusbar"] {
+		background-color: var(--primaryHighlightColor);
+	}
+
+	div[data-testid*="filter_item_"]:hover div[data-testid="listItemTileOptionDescripton"] {
+		color: var(--secondaryColor);
+	}
+
+	div[data-testid="button-navigation-left"]:hover>div>div:only-child {
+		background-color: var(--darkGrey);
+	}
+
+	div[data-testid="manage-profile-back-button"]:hover,
+	div[data-testid="profile-image-back-button"]:hover {
+		background-color: rgba(32, 32, 32, 1);
+	}
+
+	div[data-testid*="media_assetList_item_"]:hover div[data-testid*="media_assetList_new_"] {
+		opacity: 1;
+	}
+
+	div[data-testid*="multi_select_tab_"]:hover div[data-testid*="multi_select_tab_"] {
+		color: var(--secondaryColor);
+	}
+
+	:dir(ltr) div[data-testid*="media_assetList_item_"]:hover > div:only-child {
+		border-right-color: var(--primaryHighlightColor);
+		border-right-width: 4px;
+		padding-right: 24px;
+		background-color: var(--focusBgColor);
+		transform: scale(1.1);
+		opacity: 1;
+	}
+
+	:dir(rtl) div[data-testid*="media_assetList_item_"]:hover > div:only-child {
+		border-left-color: var(--primaryHighlightColor);
+		border-left-width: 4px;
+		padding-left: 24px;
+		background-color: var(--focusBgColor);
+		transform: scale(1.1);
+		opacity: 1;
+	}
+
+	/* Vertical List Tile Pressable */
+	div[data-testid*="vertical_list_tile_pressable"] {
+		align-items: center;
+	}
+
+	div[data-testid*="vertical_list_tile_pressable"] > div {
+		width: 80%;
+	}
+
+	div[data-testid*="vertical_list_tile_pressable"]:hover > div {
+		border-right-color: var(--primaryHighlightColor);
+		border-right-width: 4px;
+		background-color: var(--focusBgColor);
+		transform: scale(1.1);
+	}
+
+		/* Vertical List Tile Pressable */
+	div[data-testid*="vertical_list_tile_pressable_rtl"] {
+		align-items: center;
+	}
+
+	div[data-testid*="vertical_list_tile_pressable_rtl"] > div {
+		width: 80%;
+	}
+
+	div[data-testid*="vertical_list_tile_pressable_rtl"]:hover > div {
+		border-left-color: var(--primaryHighlightColor) !important;
+		border-right-color: var(--primaryHighlightColor) !important;
+		border-left-width: 4px;
+		border-right-width: 0px !important;
+		background-color: var(--focusBgColor);
+		transform: scale(1.1);
+	}
+
+	div[data-testid*="manage_"]:hover {
+		background-color: rgb(99, 94, 94);
+	}
+	
+	div[data-testid*="delete_"]:hover {
+		background-color: rgb(95, 93, 93);
+	}
+
+	div[data-testid*="media_assetList_item_"]:hover div[data-testid*="manage_"] {
+		opacity: 1;
+	}
+
+	div[data-testid*="media_assetList_item_"]:hover div[data-testid*="delete_"] {
+		opacity: 1;
+	}
+
+	div[data-testid*="media_assetList_item_"]:hover div[data-testid*="media_assetList__item_"] {
+		opacity: 1;
+		color: var(--secondaryColor);
+	}
+
+	div[data-testid="see_more_test_id"] div[data-focusable]:focus {
+		transform: perspective(650px) translate3d(0, 0, 50px);
+	}
+
+	div[data-testid*="media_assetList_item_"]:hover div[data-testid*="media_assetList_secondary_text"] {
+		color: var(--secondaryColor);
+	}
+
+	div[data-testid*="media_assetList_item_"]:hover div[data-testid*="media_assetList_secondary_"] {
+		color: var(--secondaryColor);
+	}
+
+	div[data-testid*="media_assetList_item_"]:hover svg[testID="svg"] {
+		fill: var(--secondaryColor);
+	}
+
+	div[data-testid*="media_assetList_item_"]:hover svg[testID="svg"] {
+		color: var(--secondaryColor);
+	}
+
+	div[data-testid*="media_assetList_item_"]:hover div[data-testID="metadataicon"] {
+		opacity: 1;
+	}
+
+	div[data-testid*="media_assetList_item_"]:hover div[data-testID="saved_progress_bar_background"] {
+		opacity: 1;
+	}
+
+	div[data-testid*="media_assetList_item_"]:hover div[data-testID="saved_progress_bar_primary"] {
+		background-color: var(--primaryHighlightColor);
+	}
+
+	div[data-testid="signoutButton"]:hover {
+		border-color: var(--secondaryColor);
+	}
+
+	div[data-testid="signoutButton"]:hover div:only-child {
+		color: var(--secondaryColor);
+	}
+
+	div[data-testid="okay_button_settings_desktop"]:hover {
+		border-color: var(--secondaryColor);
+	}
+
+	div[data-testid="okay_button_settings_desktop"]:hover div:only-child {
+		color: var(--secondaryColor);
+	}
+
+	div[data-testid="settings_tile_desktop"]:hover {
+		background-color: var(--focusBgColor);
+		border-color: var(--primaryHighlightColor);
+	}
+
+	div[data-testid="settings_tile_desktop"]:hover div:only-child {
+		border-color: var(--primaryHighlightColor);
+		color: var(--secondaryColor);
+	}
+
+	div[data-testid="settings_toggle_tile_desktop"]:hover {
+		background-color: var(--focusBgColor);
+	}
+
+	div[data-testid="MutliAccountContainer"]:hover {
+		border-color: var(--primaryHighlightColor);
+		background-Color: rgba(255, 255, 255, 0.1);
+		color: var(--secondaryColor);
+	}
+
+	div[data-testid="MutliAccountContainer"]:hover div:only-child {
+		color: var(--secondaryColor);
+		font-weight: 700;
+		font-size: 21;
+	}
+
+	div[data-testid="settings_toggle_tile_desktop"]:hover div:only-child {
+		color: var(--secondaryColor);
+	}
+
+	div[data-testid="details_screen_settings_desktop"]:hover {
+		background-color: var(--focusBgColor) !important;
+	}
+
+	div[data-testid="details_screen_settings_desktop"]:hover div:only-child {
+		color: var(--secondaryColor);
+	}
+
+	div[data-testid="details_screen_settings_desktop"]:hover div[data-testid="teelBar_details_screen_settings_desktop"] {
+		background-color: var(--primaryHighlightColor);
+	}
+
+	div[data-testid="settings_tile_desktop"]:hover div[data-testid="settings_tile_desktop_teelBar"] {
+		background-color: var(--primaryHighlightColor);
+	}
+
+	div[data-testid="settings_toggle_tile_desktop"]:hover div[data-testid="settings_toggle_tile_desktop_teelBar"] {
+		background-color: var(--primaryHighlightColor);
+	}
+
+	div[data-testid="message_popup_close_button"]:hover svg[testid="svg"] g {
+		fill: var(--secondaryColor);
+	}
+
+	div[data-testid="popup-item-view"]:hover {
+		background-color: rgba(80, 80, 80, 0.42);
+	}
+
+	div[data-testid="popup-item-view"]:hover div[data-testid="manage-popup-focusbar"] {
+		background-color: var(--primaryHighlightColor);
+	}
+
+	div[data-testid*="manage_item_view_"]:hover div[data-testid*="manage_popup_item_title"] {
+		color: var(--secondaryColor);
+	}
+
+	div[data-testid="popup-item-view"]:hover svg {
+		fill: var(--primaryHighlightColor);
+	}
+
+	div[data-testid="privacy-consent-closeIcon"]:hover svg[testid="svg"] g {
+		fill: var(--darkGrey);
+	}
+
+	div[data-testid="overlayType-1"] .shaka-text-container {
+		bottom: 150px !important;
+	}
+
+	.shaka-text-container > div > span {
+		font-size: 33px !important;
+	}
+
+	div[data-testid="manage-device-sidebar"] div[data-testid="done-button"]:hover,
+	div[data-testid="manage-device-sidebar"] div[data-testid="remove-button"]:hover,
+	div[data-testid="manage-device-popup-mobile"] div[data-testid="done-button"]:hover,
+	div[data-testid="manage-device-popup-mobile"] div[data-testid="remove-button"]:hover {
+		border: 2px solid var(--primaryHighlightColor) !important;
+		opacity: 1 !important;
+	}
+}
+
+/* Video Responsive */
+#rn-vid {
+	height: 100% !important;
+}
+
+.vjs-tech {
+	object-fit: contain !important;
+}
+
+div[data-testid*="multi_select_tab_"]{
+	text-transform: capitalize;
+}
+
+@media screen and (min-width: 1025px) and (height <= 900px) {
+	div[data-testid="about_screen_scrollView_desktop"] {
+		height: 300px;
+	}
+}
+
+@media screen and (max-width: 1024px) and (height <= 500px) {
+	div[data-testid="about_screen_scrollView_desktop"] {
+		height: 600px;
+	}
+}
+
+.shaka-text-container > div > span {
+	background-color: rgba(0, 0, 0, 0.3) !important;
+}
+
+@media only screen and (min-width: 661px) and (max-width: 1024px) {
+	.shaka-text-container > div > span {
+		font-size: 21px !important;
+	}
+
+	div[data-testid="overlayType-1"] .shaka-text-container {
+		top: 120px !important;
+	}
+}
+
+@media only screen and (min-width: 381px) and (max-width: 660px) {
+	.shaka-text-container > div > span {
+		font-size: 18px !important;
+	}
+
+	div[data-testid="overlayType-1"] .shaka-text-container {
+		top: 90px !important;
+	}
+}
+
+@media only screen and (max-width: 380px) {
+	.shaka-text-container > div > span {
+		font-size: 18px !important;
+	}
+
+	div[data-testid="overlayType-1"] .shaka-text-container {
+		top: 110px !important;
+	}
+}
+
+@media only screen and (max-height: 575.98px) and (orientation: landscape) {
+    div[data-testid="advanced-view"] {
+		margin-bottom: 26px;
+    }
+	div[data-testid="popup-sub-title"]{
+		margin-bottom: 30px;
+	}
+	div[data-testid="popup_close_button"]{
+		top: 23px;
+	}
+
+	div[data-testid="saved_content_strip_scrollViewer"] div[data-testid="no_content_container"] {
+		top: 60px 
+	}
+}
+
+@media screen and (max-device-width: 1280px) {
+	div[data-testid="header-secondary-buttons"]:hover div[data-testid="sort-icon"] svg circle {
+		stroke: none;
+	}
+}
+
+/* Common Screen RWD */
+
+/* Tile Poster */
+div[data-testid="common-screen"] div[data-testid*="_item_"] > div > div {
+	background-size: 100%;
+	max-width: 100% !important;
+	max-height: 100% !important;
+}
+
+/* Tile Poster Hover */
+div[data-testid="common-screen"] div[data-testid*="_heading_text"]:hover {
+	transform: none;
+}
+
+div[data-testid*="_item_"]:hover div[data-testid="active"] {
+	display: flex !important;
+	border: 2px solid var(--primaryHighlightColor) !important;
+	border-radius: 8px;
+	overflow: hidden !important;
+	top: -5px !important;
+	left: -5px !important;
+	right: -5px !important;
+	bottom: -5px !important;
+	width: auto !important;
+	height: auto !important;
+}
+
+body.rounded-borders-enabled div[data-testid*="_item_"]:hover div[data-testid="active"] {
+	display: flex !important;
+	border: 2px solid var(--primaryHighlightColor) !important;
+	border-radius: 8px;
+	overflow: hidden !important;
+	top: -5px !important;
+	left: -5px !important;
+	right: -5px !important;
+	bottom: -5px !important;
+	width: auto !important;
+	height: auto !important;
+}
+
+.bitmovinplayer-container {
+	position: absolute !important;
+}
+
+div[data-testid="player-container"] video {
+	width: 100%;
+	height: 100%;
+}
+
+div:has(> div[data-testid*="browse_item_"]) {
+	overflow: visible !important;
+}
+
+div[data-testid*="browse_item_"]:hover {
+	outline: 2px solid var(--primaryHighlightColor);
+	outline-offset: 3px;
+	border-radius: 10px;
+}
+
+body.rounded-borders-enabled div[data-testid*="browse_item_"]:hover {
+	outline: 2px solid var(--primaryHighlightColor);
+	outline-offset: 3px;
+	border-radius: 10px;
+}
+
+div[data-testid*="pack_item_"]:hover {
+	border: 2px solid var(--primaryHighlightColor);
+}
+
+body.rounded-borders-enabled div[data-testid*="pack_item_"]:hover {
+	border: none;
+	outline: 2px solid var(--primaryHighlightColor);
+	outline-offset: 3px;
+	border-radius: 8px;
+}
+
+div[data-testid*="thirdParty_strip_"]:hover {
+    border: 2px solid var(--primaryHighlightColor);
+}
+
+body.rounded-borders-enabled div[data-testid*="thirdParty_strip_"]:hover {
+	border: none;
+	outline: 2px solid var(--primaryHighlightColor);
+	outline-offset: 3px;
+	border-radius: 8px;
+}
+
+div:has(> div[data-testid*="banner_strip_"]) {
+	overflow: visible !important;
+}
+
+div[data-testid*="banner_strip_"]:hover {
+	outline: 2px solid var(--primaryHighlightColor);
+	outline-offset: 1px;
+	border-radius: 10px;
+}
+
+body.rounded-borders-enabled div[data-testid*="banner_strip_"]:hover {
+	outline: 2px solid var(--primaryHighlightColor);
+	outline-offset: 1px;
+	border-radius: 10px;
+}
+
+div[data-testid*="common-screen-strips"] > div > div > div > div > div {
+	height: 100% !important
+}
+
+@media (min-width: 1025px) {
+	#desktop-explore-results [data-testid$="_heading_text"] {
+		left: 31px;
+	}
+
+	#desktop-explore-results [data-testid="common-screen-strips"] > div:not([data-testid]) > div {
+		padding-left: 91px !important;
+	}
+}
+
+div[data-testid*="website-purchase-badge-container"]:hover div[data-testid*="purchase-badge-icon"]{
+	display: none;
+}
+
+div[data-testid*="purchase-badge-icon"] svg {
+	max-width: 70%;
+}
+
+div[data-testid*="watch-now-button-container"]:hover {
+	border: 3px solid var(--primaryHighlightColor) !important;
+}
+
+div[data-testid*="watch-now-button-container"]:hover div[data-testid*="watch-now-button-text"] {
+	color: var(--secondaryColor) !important;
+}
+
+div[data-testid*="manage-device-tab"]:hover {
+	color: var(--secondaryColor) !important;
+}
+
+div[data-testid="manage-button-desktop"]:hover {
+	border: 3px solid var(--primaryHighlightColor) !important;
+}
+
+div[data-testid="manage-button-desktop"]:hover div[data-testid="manage-button-text"] {
+	color: var(--secondaryColor) !important;
+}
+
+div[data-testid="device-strip"]:hover div[data-testid="manage-button-desktop"] {
+	border: 3px solid var(--primaryHighlightColor) !important;
+}
+
+div[data-testid="device-strip"]:hover div[data-testid="manage-button-text"],
+div[data-testid="device-strip"]:hover div[data-testid="label-title"],
+div[data-testid="device-strip"]:hover div[data-testid="date-text"],
+div[data-testid="device-strip"]:hover div[data-testid="device-name"] {
+	color: var(--secondaryColor) !important;
+}
+
+div[data-testid="device-strip"]:hover svg[testid="device-icon"] {
+	color: var(--secondaryColor) !important;
+}

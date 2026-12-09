@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+	<meta charset="utf-8" />
+	<!-- <meta name="viewport" content="width=device-width, initial-scale=1" /> -->
+	<meta name='viewport' content='width=1280, user-scalable=no'>
+	<meta name="theme-color" content="#000000" />
+	<!-- <script src="./devtools/fpsmeter.js"></script> -->
+	<script src="./spatial_navigation.js"></script>
+	<title>Web Ion</title>
+</head>
+<style>
+	body {
+		background: url("config/custom/assets/splash_tv.jpg");
+		background-position: 0 0;
+		background-size:contain;
+		background-color: #000;
+	}
+
+	input,
+	* {
+		outline: none;
+	}
+
+	.noAnim {
+		transition: all 1ms linear !important;
+	}
+	
+	#root {
+		/* border: 1px solid red; */
+		padding-top: 50px;
+		overflow: hidden;
+		width: 100%;
+		height: 90vh;
+	}
+
+	.scroller {
+		display: flex;
+		flex-direction: column;
+		transition: transform 600ms cubic-bezier(0.190, 1.000, 0.220, 1.000);
+		overflow: hidden;
+	}
+
+	.row {
+		margin-bottom: 1em;
+		width: "100%";
+		height: 250px;
+		overflow: hidden;
+		padding-left: 2em;
+		padding-bottom: 1em;
+		padding-top: 1em;
+
+	}
+
+	.row-title {
+		padding-top: 1em;
+		padding-bottom: 1em;
+   	 	color: #fff;
+	}
+
+	.row-scroller {
+		background-color: grey;
+		width: 3200px;
+		transition: transform 600ms cubic-bezier(0.190, 1.000, 0.220, 1.000);
+		/* transition: transform 300ms linear; */
+	}
+
+	.col {
+		width: 300px;
+		margin-right: 1em;
+		float: left;
+		transition: transform 250ms cubic-bezier(0.190, 1.000, 0.220, 1.000);
+		transition-delay: 100ms;
+		box-sizing: border-box;
+		flex: 1;
+		position: relative;
+	}
+
+	.col:focus {
+		transform: perspective(500px) translate3d(0, 0, 50px);
+		z-index: 1;
+	}
+
+	.col img {
+		max-width: 100%;
+		width: 100%;
+		height: 180px;
+		border-radius: 5px;
+		background: url("config/custom/assets/splash_tv.jpg");
+		background-position: 0 0;
+		background-size:contain;
+	}
+
+	.col:focus img {
+		box-shadow: 0 0 30px #000;
+	}
+
+	.col-title {
+		position: relative;
+		color: #fff;
+		text-align: center;
+		visibility: hidden;
+	}
+
+	.col-overlay {
+		background-color: #000;
+		opacity: .6;
+		position: absolute;
+		width: 100%;
+		height: 180px;
+		border-radius: 5px;
+		top: 0;
+	}
+
+	.col:focus .col-overlay {
+		opacity: 0;
+	}
+
+	.col:focus .col-title {
+		visibility: visible;
+	}
+</style>
+
+<body style="height: 1080px; overflow:hidden;">
+	<div id="root">
+
+	</div>
+
+	<script>
+		const SN = SpatialNavigation;
+		SN.init();
+
+
+		const ROWS = 10;
+		const COLS = 10;
+
+		const createEl = (cssClass, parent) => {
+			const el = document.createElement("div");
+			el.classList.add(cssClass);
+			parent && parent.appendChild(el);
+			return el;
+		}
+
+		const handleScroll = (rowscrollDiv, scrollDiv, rowEl, col, c) => {
+			return (e) => {
+				const nav = SN.getKeyNavigation();
+				if (nav.direction === "right" || nav.direction === "left") {
+					const colRec = col.getBoundingClientRect();
+					rowscrollDiv.style.transform = `translateX(-${col.offsetLeft}px)`;
+				} else {
+					const rowRec = rowEl.getBoundingClientRect();
+					scrollDiv.style.transform = `translateY(-${rowEl.offsetTop}px)`;
+				}
+			}
+		}
+
+		const root = document.querySelector("#root");
+		const scrollDiv = createEl("scroller", root);
+		for (let r = 0; r < ROWS; r++) {
+			const rowEl = createEl("row", scrollDiv);
+			const rowTiteEl = createEl("row-title", rowEl);
+			rowTiteEl.innerHTML = `ROW TITLE ${r}`
+			const rowsScrollDiv = createEl("row-scroller", rowEl);
+			for (let c = 0; c < COLS; c++) {
+				const col = createEl("col", rowsScrollDiv);
+				col.addEventListener("focus", handleScroll(rowsScrollDiv,scrollDiv, rowEl, col, c));
+				const img = document.createElement("img");
+				img.src = `https://picsum.photos/300/180?random=${Math.floor(Math.floor(Math.random() * 10))}`
+				col.appendChild(img);
+				const title = createEl("col-title", col);
+				title.innerHTML = `COL TTITLE ${c}`;
+				const overlay = createEl("col-overlay", col);
+			}
+			SN.add(`row-${r}`, {
+				selector: rowEl.querySelectorAll(".col"),
+				straightOnly: true,
+			})
+			SN.makeFocusable(`row-${r}`);
+		}
+		SN.focus(`row-0`)
+	</script>
+</body>

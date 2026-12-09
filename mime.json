@@ -1,0 +1,22 @@
+{
+    ".html":"text/html",
+    ".htm":"text/html",
+    ".xml":"application/xml",
+    ".js":"text/javascript",
+    ".mjs":"text/javascript",
+    ".json":"application/json",
+    ".css":"text/css",
+    ".woff":"font/woff",
+    ".woff2":"font/woff2",
+    ".ttf":"font/ttf",
+    ".otf":"font/otf",
+    ".ico":"image/vnd.microsoft.icon",
+    ".jpg":"image/jpeg",
+    ".jpeg":"image/jpeg",
+    ".png":"image/png",
+    ".svg":"image/svg+xml",
+    ".webp":"image/webp",
+    ".webm":"video/webm",
+    ".weba":"audio/webm",
+    ".zip":"application/zip"
+}

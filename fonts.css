@@ -1,0 +1,63 @@
+@font-face {
+	font-family: "Lexend-Light";
+	font-style: normal;
+	font-weight: 300;
+	src: url("./config/custom/fonts/Lexend-Light.ttf");
+	font-display: swap;
+}
+
+@font-face {
+	font-family: "Lexend-Regular";
+	font-style: normal;
+	font-weight: 400;
+	src: url("./config/custom/fonts/Lexend-Regular.ttf");
+	font-display: swap;
+}
+
+@font-face {
+	font-family: "Lexend-SemiBold";
+	font-style: normal;
+	font-weight: 600;
+	src: url("./config/custom/fonts/Lexend-SemiBold.ttf");
+	font-display: swap;
+}
+
+@font-face {
+	font-family: "Lexend-Bold";
+	font-style: normal;
+	font-weight: 700;
+	src: url("./config/custom/fonts/Lexend-Bold.ttf");
+	font-display: swap;
+}
+
+@font-face {
+	font-family: "Lexend-ExtraBold";
+	font-style: normal;
+	font-weight: 800;
+	src: url("./config/custom/fonts/Lexend-ExtraBold.ttf");
+	font-display: swap;
+}
+
+@font-face {
+	font-family: "Lexend-ExtraLight";
+	font-style: normal;
+	font-weight: 275;
+	src: url("./config/custom/fonts/Lexend-ExtraLight.ttf");
+	font-display: swap;
+}
+
+._elight{
+	font-family: "Lexend-ExtraLight";
+}
+
+._light{
+	font-family: "Lexend-Light";
+}
+
+._medium{
+	font-family: "Lexend-Regular";
+}
+
+._bold{
+	font-family: "Lexend-SemiBold";
+}
